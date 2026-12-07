@@ -1,497 +1,372 @@
-<!--
-  Hello!
-  -
-  Simplefolio is a clean and responsive portfolio template for Developers!
-  Created by Jacobo Martinez.
-  -
-  Github Repo: https://github.com/cobiwave/simplefolio/
-  Readme: https://github.com/cobiwave/simplefolio/README.md
-  -
-  For business & inquires, contact me -> jacobojavier98@gmail.com
--->
 <!DOCTYPE html>
-<html lang="en" class="sr">
+<html lang="en">
   <head>
     <meta charset="utf-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <link rel="shortcut icon" type="image/png" href="assets/favicon.png" />
-
-    <!-- Todo: put here your site title -->
-    <title>[cbuwana] | Developer</title>
-    <!-- Todo: add some coding keywords below - e.g: (javascript, yourusername, etc) -->
+    <title>Muhammad Chandra Buwana | Fullstack Developer</title>
     <meta
-      name="keywords"
-      content="cbuwana, chandrabuwana ,react native ,javascript ,nextjs ,react"
+      name="description"
+      content="Fullstack developer building web and mobile apps, from the API to the screen. React Native, Next.js, Go and .NET."
     />
-    <!-- Todo: improve your SEO by adding a small description of you -->
-    <meta name="description" content="[Muhammad Chandra Buwana] | Developer" />
+    <link rel="canonical" href="https://cbuwana.com/" />
+    <meta name="theme-color" content="#1f2547" />
 
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://cbuwana.com/" />
+    <meta property="og:title" content="Muhammad Chandra Buwana | Fullstack Developer" />
+    <meta
+      property="og:description"
+      content="I build web and mobile apps, from the API to the screen."
     />
-    <link rel="stylesheet" href="styles.scss" />
-    <script
-      defer
-      src="https://unpkg.com/scrollreveal@4.0.0/dist/scrollreveal.min.js"
-    ></script>
+    <!-- Copied to the site root by the build script, so the address never changes. -->
+    <meta property="og:image" content="https://cbuwana.com/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
 
-    <!-- Todo: remove the below script once you finish your portfolio -->
-    <script async defer src="https://buttons.github.io/buttons.js"></script>
+    <link rel="icon" type="image/png" href="assets/favicon.png" />
+    <link rel="stylesheet" href="styles.css" />
   </head>
 
-  <!-- Todo: read the following HTML Todos to create your stunning portfolio website -->
   <body>
-    <div id="top"></div>
+    <a class="skip-link" href="#work">Skip to my work</a>
 
-    <!-- **** Hero Section **** -->
-    <section id="hero" class="jumbotron">
-      <div class="container">
-        <h1 class="hero-title load-hidden">
-          Hi, my name is
-          <span class="text-color-main">Muhammad Chandra Buwana</span>
-          <br />
-          I'm the Web Developer.
-        </h1>
-        <p class="hero-cta load-hidden">
-          <a rel="noreferrer" class="cta-btn cta-btn--hero" href="#about"
-            >Know more</a
-          >
-        </p>
-      </div>
-    </section>
-    <!-- /END Hero Section -->
+    <div class="hero">
+      <header class="container site-header">
+        <a class="logo" href="/">cbuwana</a>
+        <nav class="hotbar" aria-label="Main">
+          <a href="#work">Work</a>
+          <a href="#about">About</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </header>
 
-    <!-- **** About Section **** -->
-    <section id="about">
-      <div class="container">
-        <h2 class="section-title load-hidden">About me</h2>
-        <div class="row about-wrapper">
-          <div class="col-md-6 col-sm-12">
-            <div class="about-wrapper__image load-hidden">
-              <img
-                alt="Profile Image"
-                class="img-fluid rounded shadow-lg"
-                height="auto"
-                width="300px"
-                src="assets/profile_pic.jpg"
-                alt="Profile Image"
-              />
-            </div>
+      <div class="container hero-content">
+        <div class="intro">
+          <h1>
+            <span class="name">Muhammad Chandra Buwana</span>
+            Fullstack Developer
+          </h1>
+          <p class="lead">I build web and mobile apps, from the API to the screen.</p>
+          <div class="buttons">
+            <a class="button button-primary" href="mailto:cbuwana@gmail.com">Hire me</a>
+            <a class="button" href="assets/Resume-M-Chandra-Buwana.pdf">View resume</a>
           </div>
-          <div class="col-md-6 col-sm-12">
-            <div class="about-wrapper__info load-hidden">
-              <p class="about-wrapper__info-text">
-                As a web developer with 6 years of hands-on experience, I've
-                contributing to a wide range of web and mobile projects, shaping
-                captivating user experiences and ensuring seamless
-                functionality. My primary stack includes React, React Native,
-                and Node.js, which I have masterfully wielded to create modern,
-                high-performance applications.
-              </p>
-              <p class="about-wrapper__info-text">
-                <!-- Extra Information about you! like hobbies and your goals. -->
-              </p>
-              <span class="d-flex mt-3">
-                <a
-                  rel="noreferrer"
-                  target="_blank"
-                  class="cta-btn cta-btn--resume"
-                  href="assets/Resume-M-Chandra-Buwana.pdf"
-                >
-                  View Resume
-                </a>
-              </span>
+        </div>
+
+        <div class="crafting">
+          <dl class="crafting-grid">
+            <div>
+              <dt>Mobile</dt>
+              <dd>React Native</dd>
+              <dd>Flutter</dd>
+              <dd>Expo</dd>
             </div>
+            <div>
+              <dt>Web</dt>
+              <dd>React</dd>
+              <dd>Next.js</dd>
+              <dd>TypeScript</dd>
+            </div>
+            <div>
+              <dt>Backend</dt>
+              <dd>Go</dd>
+              <dd>.NET</dd>
+              <dd>Node.js</dd>
+            </div>
+          </dl>
+          <span class="crafting-equals" aria-hidden="true">=</span>
+          <div class="crafting-result" aria-hidden="true">
+            <img src="assets/img/crafted-apps.png" alt="" width="80" height="70" />
           </div>
         </div>
       </div>
-    </section>
-    <!-- /END About Section -->
+    </div>
 
-    <!-- **** Projects Section **** -->
-    <section id="projects">
-      <div class="container">
-        <div class="project-wrapper">
-          <h2 class="section-title dark-blue-text">Projects</h2>
+    <main>
+      <section id="work" class="container section">
+        <h2>Selected work</h2>
 
-          <!-- Notice: each .row is a project -->
-          <div class="row">
-            <div class="col-lg-4 col-sm-12">
-              <div class="project-wrapper__text load-hidden">
-                <h3 class="project-wrapper__text-title">KlikDokter Web App</h3>
-                <div>
-                  <p class="mb-4">
-                    In this project, I have created Telemedicine consultasions
-                    with licensed doctors from various specialties and has an
-                    online pharmacy that delivers prescription medications, over
-                    the counter medications and healtcare products. In this
-                    project i have created several featured chat with doctor and
-                    get prescription until get the pharmacy from home. Tect
-                    stack that i have used in this project is Next.js and Antd
-                    as UI Framework
-                  </p>
-                </div>
-                <a
-                  rel="noreferrer"
-                  target="_blank"
-                  class="cta-btn cta-btn--hero"
-                  href="https://www.klikdokter.com/"
-                >
-                  See Live
-                </a>
-                <!-- <a
-                  rel="noreferrer"
-                  target="_blank"
-                  class="cta-btn text-color-main"
-                  href="#!"
-                >
-                  Source Code
-                </a> -->
-              </div>
-            </div>
-            <div class="col-lg-8 col-sm-12">
-              <div class="project-wrapper__image load-hidden">
-                <a
-                  rel="noreferrer"
-                  href="https://www.klikdokter.com/"
-                  target="_blank"
-                >
-                  <div
-                    data-tilt
-                    data-tilt-max="4"
-                    data-tilt-glare="true"
-                    data-tilt-max-glare="0.5"
-                    class="thumbnail rounded js-tilt"
-                  >
-                    <img
-                      alt="Project Image"
-                      class="img-fluid"
-                      src="assets/klikdokter.png"
-                    />
-                  </div>
-                </a>
-              </div>
-            </div>
+        <article class="case">
+          <div class="case-text">
+            <h3>E-Drives</h3>
+            <p class="case-summary">Health and safety app for mining and industrial sites</p>
+            <h4>The problem</h4>
+            <p>
+              Field workers, supervisors and clinic staff handle permits, medical checks,
+              vehicle inspections and training. Work can’t stop when the signal drops.
+            </p>
+            <h4>What I built</h4>
+            <p>
+              <strong>Mobile:</strong> the whole React Native app, with an offline queue that
+              syncs when the connection returns.
+            </p>
+            <p>
+              <strong>Backend:</strong> the .NET services for KIMPER (mine driving permits) and
+              PICA (tracking problems and their corrective actions).
+            </p>
           </div>
-          <div class="row">
-            <div class="col-lg-4 col-sm-12">
-              <div class="project-wrapper__text load-hidden">
-                <h3 class="project-wrapper__text-title">Bisa Trade Web App</h3>
-                <div>
-                  <p class="mb-4">
-                    Bisa trade is a portal to bring together exporters from
-                    indonesia with importers from abroad, here importers can see
-                    data and information from Indonesia exporters starting from
-                    the price of goods, goods supplies and the address of the
-                    exporter itself. Tech stack that i have use is Next.Js and
-                    Sass as UI Framework
-                  </p>
-                </div>
-                <a
-                  rel="noreferrer"
-                  target="_blank"
-                  class="cta-btn cta-btn--hero"
-                  href="https://bisatrade.com/"
-                >
-                  See Live
-                </a>
+          <figure class="diagram">
+            <dl>
+              <div>
+                <dt>Screen</dt>
+                <dd class="mine">Mobile app</dd>
               </div>
-            </div>
-            <div class="col-lg-8 col-sm-12">
-              <div class="project-wrapper__image load-hidden">
-                <a
-                  rel="noreferrer"
-                  href="https://bisatrade.com/"
-                  target="_blank"
-                >
-                  <div
-                    data-tilt
-                    data-tilt-max="4"
-                    data-tilt-glare="true"
-                    data-tilt-max-glare="0.5"
-                    class="thumbnail rounded js-tilt"
-                  >
-                    <img
-                      alt="Project Image"
-                      class="img-fluid"
-                      src="assets/bisatrade.png"
-                    />
-                  </div>
-                </a>
+              <div>
+                <dt>On device</dt>
+                <dd class="mine">Offline queue</dd>
               </div>
-            </div>
-          </div>
-          <div class="row">
-            <div class="col-lg-4 col-sm-12">
-              <div class="project-wrapper__text load-hidden">
-                <h3 class="project-wrapper__text-title">Fitco Apps</h3>
-                <div>
-                  <p class="mb-4">
-                    Fitco Apps is a cutting-edge fitness and wellness platform
-                    that empowers individuals to take control of their health
-                    and well-being. With a wide range of features and
-                    functionalities, Fitco Apps offers a comprehensive solution
-                    for users looking to achieve their fitness goals, stay
-                    active, and lead healthier lives.
-                  </p>
-                </div>
-                <a
-                  rel="noreferrer"
-                  target="_blank"
-                  class="cta-btn cta-btn--hero"
-                  href="https://play.google.com/store/apps/details?id=com.twenty.fit&hl=en&gl=US"
-                >
-                  See on Google Play
-                </a>
-                <a
-                  rel="noreferrer"
-                  target="_blank"
-                  class="cta-btn cta-btn--hero"
-                  href="https://apps.apple.com/id/app/fitco-indonesia/id1475504793"
-                >
-                  See on App Store
-                </a>
-                <!-- <a
-                  rel="noreferrer"
-                  target="_blank"
-                  class="cta-btn text-color-main"
-                  href="#!"
-                >
-                  Source Code
-                </a> -->
+              <div>
+                <dt>.NET API</dt>
+                <dd class="mine">KIMPER</dd>
+                <dd class="mine">PICA</dd>
+                <dd>Other modules</dd>
               </div>
-            </div>
-            <div class="col-lg-8 col-sm-12">
-              <div class="project-wrapper__image load-hidden">
-                <a
-                  rel="noreferrer"
-                  href="https://play.google.com/store/apps/details?id=com.twenty.fit&hl=en&gl=US"
-                  target="_blank"
-                >
-                  <div
-                    data-tilt
-                    data-tilt-max="4"
-                    data-tilt-glare="true"
-                    data-tilt-max-glare="0.5"
-                    class="thumbnail rounded js-tilt"
-                  >
-                    <img
-                      alt="Project Image"
-                      class="img-fluid"
-                      src="assets/FitcoExample.jpg"
-                    />
-                  </div>
-                </a>
+              <div>
+                <dt>Data</dt>
+                <dd>Database</dd>
               </div>
-            </div>
-          </div>
-          <!-- /END Project -->
+            </dl>
+            <figcaption>
+              <span class="key key-mine">Built by me</span>
+              <span class="key">Rest of the system</span>
+            </figcaption>
+          </figure>
+          <ul class="recipe" aria-label="Built with">
+            <li>React Native</li>
+            <li>TypeScript</li>
+            <li>Realm</li>
+            <li>.NET</li>
+            <li class="recipe-result">E-Drives</li>
+          </ul>
+        </article>
 
-          <!-- Notice: each .row is a project -->
-          <div class="row">
-            <div class="col-lg-4 col-sm-12">
-              <div class="project-wrapper__text load-hidden">
-                <h3 class="project-wrapper__text-title">Ternak Uang</h3>
-                <div>
-                  <p class="mb-4">
-                    In this application i have created several features
-                    including: Event Hub: Uncover a diverse array of free and
-                    paid events, empowering you to expand your livestock
-                    knowledge and connect with industry experts. Event Calendar:
-                    Stay organized and informed with our user-friendly calendar,
-                    keeping you abreast of upcoming livestock events and
-                    ensuring you never miss a valuable opportunity. Expert Stock
-                    Recommendations and Reviews: Seek guidance from industry
-                    experts and gain valuable insights from comprehensive stock
-                    reviews, enabling you to make informed investment decisions.
-                    Tech stack that i have used is React Native to develop
-                    Android and IOS mobile App
-                  </p>
-                </div>
-                <a
-                  rel="noreferrer"
-                  target="_blank"
-                  class="cta-btn cta-btn--hero"
-                  href="https://play.google.com/store/apps/details?id=com.ternak.uang&hl=en_US"
-                >
-                  See on Google Play
-                </a>
-                <a
-                  rel="noreferrer"
-                  target="_blank"
-                  class="cta-btn cta-btn--hero"
-                  href="https://apps.apple.com/id/app/ternak-uang/id1554891989"
-                >
-                  See on App Store
-                </a>
-                <!-- <a
-                  rel="noreferrer"
-                  target="_blank"
-                  class="cta-btn text-color-main"
-                  href="#!"
-                >
-                  Source Code
-                </a> -->
-              </div>
-            </div>
-            <div class="col-lg-8 col-sm-12">
-              <div class="project-wrapper__image load-hidden">
-                <a
-                  rel="noreferrer"
-                  href="https://play.google.com/store/apps/details?id=com.ternak.uang&hl=en_US"
-                  target="_blank"
-                >
-                  <div
-                    data-tilt
-                    data-tilt-max="4"
-                    data-tilt-glare="true"
-                    data-tilt-max-glare="0.5"
-                    class="thumbnail rounded js-tilt"
-                  >
-                    <img
-                      alt="Project Image"
-                      class="img-fluid"
-                      src="assets/ternakuang.png"
-                    />
-                  </div>
-                </a>
-              </div>
-            </div>
+        <article class="case">
+          <div class="case-text">
+            <h3>LSF</h3>
+            <p class="case-summary">Websites for Indonesia’s Film Censorship Board</p>
+            <p class="tech">In development</p>
+            <h4>The problem</h4>
+            <p>
+              The old sites run on a legacy CMS. The new ones move to a modern stack while
+              keeping the look visitors already know.
+            </p>
+            <h4>What I built</h4>
+            <p>
+              <strong>Frontend:</strong> two public websites and two admin panels in Next.js, in
+              one monorepo with shared components and types.
+            </p>
+            <p>
+              <strong>Backend:</strong> the news module of the Go API that serves all four apps.
+            </p>
           </div>
-          <!-- /END Project -->
+          <figure class="diagram">
+            <dl>
+              <div class="pairs">
+                <dt>Screen</dt>
+                <dd class="mine">LSF website</dd>
+                <dd class="mine">LSF admin</dd>
+                <dd class="mine">PPID website</dd>
+                <dd class="mine">PPID admin</dd>
+              </div>
+              <div>
+                <dt>Go API</dt>
+                <dd class="mine">News</dd>
+                <dd>Other modules</dd>
+              </div>
+              <div>
+                <dt>Data</dt>
+                <dd>PostgreSQL</dd>
+                <dd>Redis</dd>
+              </div>
+            </dl>
+            <figcaption>
+              <span class="key key-mine">Built by me</span>
+              <span class="key">Rest of the system</span>
+            </figcaption>
+          </figure>
+          <ul class="recipe" aria-label="Built with">
+            <li>Next.js</li>
+            <li>Go</li>
+            <li>PostgreSQL</li>
+            <li>Redis</li>
+            <li class="recipe-result">4 apps, 1 API</li>
+          </ul>
+        </article>
 
-          <!-- Notice: each .row is a project -->
-          <div class="row">
-            <div class="col-lg-4 col-sm-12">
-              <div class="project-wrapper__text load-hidden">
-                <h3 class="project-wrapper__text-title">VDA Mobile App</h3>
-                <div>
-                  <p class="mb-4">
-                    In this project I have created an application to make it
-                    easier for the management of a well-known mining company in
-                    Indonesia to assess its employees.I have used the
-                    360-degree. 360-degree method is a performance evaluation
-                    process that gathers feedback from multiple sources,
-                    including supervisors, colleagues, and subordinates. Tech
-                    stack that i have used is React Native to develop IOS and
-                    Android Mobile Apps.
-                  </p>
-                </div>
-                <a
-                  rel="noreferrer"
-                  target="_blank"
-                  class="cta-btn cta-btn--hero"
-                  href="https://play.google.com/store/apps/details?id=com.vdamobileandroid&pcampaignid=web_share"
-                >
-                  See on Google Play
-                </a>
-                <a
-                  rel="noreferrer"
-                  target="_blank"
-                  class="cta-btn text-color-main"
-                  href="https://apps.apple.com/id/app/values-daily-assessment/id1545628194"
-                >
-                  See on App Store
-                </a>
-              </div>
-            </div>
-            <div class="col-lg-8 col-sm-12">
-              <div class="project-wrapper__image load-hidden">
-                <a
-                  rel="noreferrer"
-                  href="https://apps.apple.com/id/app/values-daily-assessment/id1545628194"
-                  target="_blank"
-                >
-                  <div
-                    data-tilt
-                    data-tilt-max="4"
-                    data-tilt-glare="true"
-                    data-tilt-max-glare="0.5"
-                    class="thumbnail rounded js-tilt"
-                  >
-                    <img
-                      alt="Project Image"
-                      class="img-fluid"
-                      src="assets/vda.png"
-                    />
-                  </div>
-                </a>
-              </div>
-            </div>
+        <article class="case">
+          <div class="case-text">
+            <h3>Ternak Uang</h3>
+            <p class="case-summary">Investing education app</p>
+            <h4>The problem</h4>
+            <p>People learning to invest need events, dates and expert views in one place.</p>
+            <h4>What I built</h4>
+            <p>
+              <strong>Mobile:</strong> the event hub for free and paid events, the event
+              calendar, and expert stock recommendations and reviews, for Android and iOS.
+            </p>
           </div>
+          <img
+            class="case-image"
+            src="assets/img/ternakuang.webp"
+            alt="Four Ternak Uang screens: home, academy, event calendar and live classes"
+            width="1120"
+            height="582"
+            loading="lazy"
+          />
+          <ul class="recipe" aria-label="Built with">
+            <li>React Native</li>
+            <li class="recipe-result">Android + iOS</li>
+          </ul>
+        </article>
+      </section>
 
-          <!-- /END Project -->
+      <section class="container section">
+        <h2>More projects</h2>
+        <div class="cards">
+          <article class="card">
+            <h3>Lancet</h3>
+            <p class="tech">Legal platform</p>
+            <p>
+              A platform for putting laws and regulations into practice, made for a subsidiary of
+              ANTARA, Indonesia’s news agency. It combines project management with knowledge
+              engineering for legislation.
+            </p>
+          </article>
+
+          <article class="card">
+            <h3>Guardify</h3>
+            <p class="tech">Flutter, BLoC, SignalR</p>
+            <p>
+              App for security guards with realtime updates and biometric sign-in. Its theming
+              lets the same code ship under a client’s own brand.
+            </p>
+          </article>
+
+          <article class="card">
+            <h3>GSIT</h3>
+            <p class="tech">Flutter, GetX, Firebase</p>
+            <p>
+              Mobile app with push notifications, photo and video viewing, and caching for use
+              offline.
+            </p>
+          </article>
+
+          <article class="card">
+            <img
+              src="assets/img/klikdokter.webp"
+              alt="KlikDokter home, consultation and doctor list pages"
+              width="1080"
+              height="540"
+              loading="lazy"
+            />
+            <h3>KlikDokter</h3>
+            <p class="tech">Next.js, Ant Design</p>
+            <p>
+              Telemedicine site. I built features covering doctor chat, prescriptions and
+              ordering medicine for home delivery.
+            </p>
+            <p class="card-links">
+              <a href="https://www.klikdokter.com/">Visit KlikDokter</a>
+            </p>
+          </article>
+
+          <article class="card">
+            <img
+              src="assets/img/vda.webp"
+              alt="VDA score, feedback and assessment screens"
+              width="1080"
+              height="540"
+              loading="lazy"
+            />
+            <h3>VDA</h3>
+            <p class="tech">React Native</p>
+            <p>Employee assessment app for a mining company, using 360-degree feedback.</p>
+            <p class="card-links">
+              <a
+                href="https://play.google.com/store/apps/details?id=com.vdamobileandroid"
+                aria-label="VDA on Google Play"
+                >Google Play</a
+              >
+              <a
+                href="https://apps.apple.com/id/app/values-daily-assessment/id1545628194"
+                aria-label="VDA on the App Store"
+                >App Store</a
+              >
+            </p>
+          </article>
+
+          <article class="card">
+            <img
+              src="assets/img/bisatrade.webp"
+              alt="Bisa Trade pages listing Indonesian commodities"
+              width="1080"
+              height="540"
+              loading="lazy"
+            />
+            <h3>Bisa Trade</h3>
+            <p class="tech">Next.js, Sass</p>
+            <p>Portal where importers abroad look up Indonesian exporters, prices and stock.</p>
+          </article>
+
+          <article class="card">
+            <img
+              src="assets/img/fitco.webp"
+              alt="Fitco home, gym access, classes and membership screens"
+              width="1080"
+              height="540"
+              loading="lazy"
+            />
+            <h3>Fitco</h3>
+            <p class="tech">Mobile app</p>
+            <p>Fitness and wellness app that helps people stay active.</p>
+            <p class="card-links">
+              <a
+                href="https://apps.apple.com/id/app/fitco-indonesia/id1475504793"
+                aria-label="Fitco on the App Store"
+                >App Store</a
+              >
+            </p>
+          </article>
         </div>
-      </div>
-    </section>
-    <!-- /END Projects Section -->
+      </section>
 
-    <!-- **** Contact Section **** -->
-    <!-- <section id="contact">
-      <div class="container">
-        <h2 class="section-title">Contact</h2>
-        <div class="contact-wrapper load-hidden">
-          <p class="contact-wrapper__text">[Put your call to action here]</p>
-          <a
-            rel="noreferrer"
-            target="_blank"
-            class="cta-btn cta-btn--resume"
-            href="mailto:example@email.com"
-            >Call to Action</a
-          >
+      <section id="about" class="about">
+        <div class="container about-content">
+          <img
+            src="assets/img/profile.webp"
+            alt="Muhammad Chandra Buwana"
+            width="680"
+            height="779"
+            loading="lazy"
+          />
+          <div>
+            <h2>About me</h2>
+            <p>
+              I have 6 years of hands-on experience building for the web, Android and iOS. I’ve
+              worked on safety tools for mining sites, a government website, telemedicine and
+              investing education.
+            </p>
+            <p>
+              On E-Drives and LSF I worked on both sides: the interface people use and the API
+              behind it.
+            </p>
+          </div>
         </div>
+      </section>
+    </main>
+
+    <footer id="contact" class="container section">
+      <h2>Have a role or a project in mind?</h2>
+      <p class="contact-text">I’m open to full-time roles and freelance work.</p>
+      <div class="buttons">
+        <a class="button button-primary" href="mailto:cbuwana@gmail.com">Email me</a>
+        <a class="button" href="https://www.linkedin.com/in/muhammad-chandra-buwana-279334128/"
+          >LinkedIn</a
+        >
+        <a class="button" href="https://github.com/chandrabuwana">GitHub</a>
       </div>
-    </section> -->
-    <!-- /END Contact Section -->
-
-    <!-- **** Footer Section **** -->
-    <footer class="footer navbar-static-bottom">
-      <div class="container">
-        <a rel="noreferrer" href="#top" class="back-to-top">
-          <i class="fa fa-angle-up fa-2x" aria-hidden="true"></i>
-        </a>
-        <div class="social-links">
-          <!-- <a rel="noreferrer" href="" target="_blank">
-            <i class="fa fa-twitter fa-inverse"></i>
-          </a> -->
-          <a rel="noreferrer" href="mailto:cbuwana@gmail.com" target="_blank">
-            <i class="fa fa-google fa-inverse"></i>
-          </a>
-
-          <a
-            rel="noreferrer"
-            href="https://www.linkedin.com/in/muhammad-chandra-buwana-279334128/"
-            target="_blank"
-          >
-            <i class="fa fa-linkedin fa-inverse"></i>
-          </a>
-          <a
-            rel="noreferrer"
-            href="https://github.com/chandrabuwana"
-            target="_blank"
-          >
-            <i class="fa fa-github fa-inverse"></i>
-          </a>
-        </div>
-
-        <hr />
-
-        <!-- Notice: if you want to give me some credit, it will be huge for me! if not, put your data on it -->
-        <p class="footer__text">
-          © 2021 - Template developed by
-          <a
-            rel="noreferrer"
-            href="https://github.com/chandrabuwana"
-            target="_blank"
-            >Muhammad Chandra Buwana</a
-          >
-        </p>
-      </div>
+      <p class="copyright">© 2026 Muhammad Chandra Buwana</p>
     </footer>
-    <!-- /END Footer Section -->
-
-    <script defer type="module" src="index.js"></script>
   </body>
 </html>
