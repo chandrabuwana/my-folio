@@ -683,9 +683,17 @@ h1 {
     gap: 28px;
   }
 }
+@media (max-width: 400px) {
+  .button {
+    padding-inline: 20px;
+  }
+}
 @media (max-width: 380px) {
   .site-header {
     flex-wrap: wrap;
+  }
+  h1 {
+    font-size: min(5.25rem, 24vw);
   }
   .crafting-grid > div {
     grid-template-columns: repeat(3, minmax(0, 1fr));
